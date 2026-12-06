@@ -262,10 +262,7 @@ void Operations(int levelDifficulty, string operation, Func<int,int,int> calcula
                     Console.WriteLine("Correct!");
                 }
                 else
-                {
-                    points = Math.Max(0, points - 1);
                     Console.WriteLine($"Incorrect. The correct answer is {correctAnswer}.");
-                }
             }
             else
                 Console.WriteLine("Invalid input. Please enter a valid number.");
